@@ -62,7 +62,8 @@
 ---
 ### Achievements & Published Projects :
 
-As a Flutter Developer with 2+ years of professional experience at **SparkTech Agency** (attached via BD Calling Academy), I have worked on multiple live and production-ready applications. Here are my key achievements and projects:
+Mobile App Developer at OneTech | 2+ years of Flutter experience (previously at SparkTech Agency via BD Calling Academy), specializing in cross-platform production apps. Explore my live applications and key projects below:
+
 <h2 align="center">Published Apps & Real-World Projects</h2>
 
 <table width="100%">
