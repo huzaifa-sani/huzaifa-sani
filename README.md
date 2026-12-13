@@ -62,7 +62,7 @@
 ---
 ### Achievements & Published Projects :
 
-Mobile App Developer at OneTech | 2+ years of Flutter experience (previously at SparkTech Agency via BD Calling Academy), specializing in cross-platform production apps. Explore my live applications and key projects below:
+Mobile App Developer at OneTech | 2+ years of Flutter experience (previously at SparkTech Agency), specializing in cross-platform production apps. Explore my live applications and key projects below:
 
 <h2 align="center">Published Apps & Real-World Projects</h2>
 
