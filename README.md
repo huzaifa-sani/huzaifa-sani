@@ -197,7 +197,7 @@ Mobile App Developer at OneTech | 2+ years of Flutter experience (previously at 
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
-      <a href="https://phitron.io/" target="_blank"><h3><u>🎓 Phitron</u></h3></a>
+      <h3><a href="https://phitron.io/" target="_blank"><u>🎓 Phitron</u></a></h3>
       <p>Computer Science Fundamentals (Fall 2026)</p>
       <a href="https://phitron.io/" target="_blank">
         <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C/C++" width="44" height="44" />
@@ -205,7 +205,7 @@ Mobile App Developer at OneTech | 2+ years of Flutter experience (previously at 
       </a>
     </td>
     <td width="50%" align="center" valign="top">
-      <a href="https://ostad.app/dashboard/my-courses/682a82776a5bde5a54e7d2ae" target="_blank"><h3><u>🎓 Flutter</u></h3></a>
+      <h3><a href="https://ostad.app/dashboard/my-courses/682a82776a5bde5a54e7d2ae" target="_blank"><u>🎓 Flutter</u></a></h3>
       <p>Ostad - Batch 12 | Flutter Developer Training</p>
       <a href="https://ostad.app/dashboard/my-courses/682a82776a5bde5a54e7d2ae" target="_blank">
         <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg" alt="Flutter" width="46" height="46" />
@@ -214,14 +214,14 @@ Mobile App Developer at OneTech | 2+ years of Flutter experience (previously at 
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
-      <a href="https://bongoacademy.com/" target="_blank"><h3><u>🎓 Android App Development</u></h3></a>
+      <h3><a href="https://bongoacademy.com/" target="_blank"><u>🎓 Android App Development</u></a></h3>
       <p> Bongo Academy | ID: 74012</p>
       <a href="https://bongoacademy.com/" target="_blank">
         <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original.svg" alt="Android" width="46" height="46" />
       </a>
     </td>
     <td width="50%" align="center" valign="top">
-      <a href="https://bongoacademy.com/" target="_blank"><h3><u>🎓 Kotlin</u></h3></a>
+      <h3><a href="https://bongoacademy.com/" target="_blank"><u>🎓 Kotlin</u></a></h3>
       <p>Bongo Academy-Batch 1 | ID: 85569</p>
       <a href="https://bongoacademy.com/" target="_blank">
         <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" alt="Kotlin" width="46" height="46" />
