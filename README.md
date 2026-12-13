@@ -63,65 +63,78 @@
 ### Achievements & Published Projects :
 
 As a Flutter Developer with 2+ years of professional experience at **SparkTech Agency** (attached via BD Calling Academy), I have worked on multiple live and production-ready applications. Here are my key achievements and projects:
-### Published Apps & Real-World Projects :
+<h2 align="center">🚀 Published Apps & Real-World Projects</h2>
 
-<br>
-<table align="center" width="100%">
+<table width="100%">
   <!-- Row 1: Sparky Toolbox & Prebry -->
   <tr>
-    <td width="50%" align="center" style="border: 2px solid #00C7B7; border-radius: 12px; background-color: #0d1117; padding: 20px;" valign="top">
-      <h3 style="color: #00C7B7; margin-bottom: 8px;">🚀 Sparky Toolbox</h3>
-      <p style="font-size: 13px; color: #8b949e; margin-bottom: 15px;">Utility and toolkit app (Available on Play Store & Apple App Store).</p>
-      <p style="margin: 0; display: inline-flex; align-items: center; gap: 8px; flex-wrap: wrap; justify-content: center;">
-        <a href="https://play.google.com/store/apps/details?id=com.trinfjhtechsolutions.sparkytools" target="_blank" style="text-decoration: none;"><img src="https://img.shields.io/badge/Google%20Play-43A047?style=for-the-badge&logo=googleplay&logoColor=white" alt="Play Store" style="display: block;" /></a>
-        <a href="https://apps.apple.com/us/app/sparky-toolbox/id6782320797" target="_blank" style="text-decoration: none;"><img src="https://img.shields.io/badge/App%20Store-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" alt="App Store" style="display: block;" /></a>
+    <td width="50%" align="center" valign="top">
+      <h3>🚀 Sparky Toolbox</h3>
+      <p>Electrical utility & calculator toolkit available on Google Play and Apple App Store.</p>
+      <p>
+        <a href="https://play.google.com/store/apps/details?id=com.trinfjhtechsolutions.sparkytools" target="_blank">
+          <img src="https://img.shields.io/badge/Google%20Play-43A047?style=for-the-badge&logo=googleplay&logoColor=white" alt="Play Store" />
+        </a>
+        <a href="https://apps.apple.com/us/app/sparky-toolbox/id6782320797" target="_blank">
+          <img src="https://img.shields.io/badge/App%20Store-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" alt="App Store" />
+        </a>
       </p>
     </td>
-    <td width="50%" align="center" style="border: 2px solid #00C7B7; border-radius: 12px; background-color: #0d1117; padding: 20px;" valign="top">
-      <h3 style="color: #00C7B7; margin-bottom: 8px;">👨‍🍳 Prebry</h3>
-      <p style="font-size: 13px; color: #8b949e; margin-bottom: 15px;">Chef hiring platform, transitioned to professional chef hiring (Available on Play Store & Apple App Store).</p>
-      <p style="margin: 0; display: inline-flex; align-items: center; gap: 8px; flex-wrap: wrap; justify-content: center;">
-        <a href="https://play.google.com/store/apps/details?id=com.privae.users.ios" target="_blank" style="text-decoration: none;"><img src="https://img.shields.io/badge/Google%20Play-43A047?style=for-the-badge&logo=googleplay&logoColor=white" alt="Play Store" style="display: block;" /></a>
-        <a href="https://apps.apple.com/us/app/privae/id6756812318" target="_blank" style="text-decoration: none;"><img src="https://img.shields.io/badge/App%20Store-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" alt="App Store" style="display: block;" /></a>
+    <td width="50%" align="center" valign="top">
+      <h3>👨‍🍳 Prebry</h3>
+      <p>Professional chef-hiring platform live on both Google Play and Apple App Store.</p>
+      <p>
+        <a href="https://play.google.com/store/apps/details?id=com.privae.users.ios" target="_blank">
+          <img src="https://img.shields.io/badge/Google%20Play-43A047?style=for-the-badge&logo=googleplay&logoColor=white" alt="Play Store" />
+        </a>
+        <a href="https://apps.apple.com/us/app/privae/id6756812318" target="_blank">
+          <img src="https://img.shields.io/badge/App%20Store-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" alt="App Store" />
+        </a>
       </p>
     </td>
   </tr>
-  
+
   <!-- Row 2: Beauty Run & FWAZ -->
   <tr>
-    <td width="50%" align="center" style="border: 2px solid #00C7B7; border-radius: 12px; background-color: #0d1117; padding: 20px;" valign="top">
-      <h3 style="color: #00C7B7; margin-bottom: 8px;">🛍️ Beauty Run</h3>
-      <p style="font-size: 13px; color: #8b949e; margin-bottom: 15px;">E-commerce shopping application (Available on Play Store & Apple App Store).</p>
-      <p style="margin: 0; display: inline-flex; align-items: center; gap: 8px; flex-wrap: wrap; justify-content: center;">
-        <a href="https://play.google.com/store/apps/details?id=com.beauty.users&pli=1" target="_blank" style="text-decoration: none;"><img src="https://img.shields.io/badge/Google%20Play-43A047?style=for-the-badge&logo=googleplay&logoColor=white" alt="Play Store" style="display: block;" /></a>
-        <a href="https://apps.apple.com/us/app/beautyrun-app/id6779861868" target="_blank" style="text-decoration: none;"><img src="https://img.shields.io/badge/App%20Store-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" alt="App Store" style="display: block;" /></a>
+    <td width="50%" align="center" valign="top">
+      <h3>🛍️ Beauty Run</h3>
+      <p>Full-featured e-commerce shopping app published on Google Play and Apple App Store.</p>
+      <p>
+        <a href="https://play.google.com/store/apps/details?id=com.beauty.users&pli=1" target="_blank">
+          <img src="https://img.shields.io/badge/Google%20Play-43A047?style=for-the-badge&logo=googleplay&logoColor=white" alt="Play Store" />
+        </a>
+        <a href="https://apps.apple.com/us/app/beautyrun-app/id6779861868" target="_blank">
+          <img src="https://img.shields.io/badge/App%20Store-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" alt="App Store" />
+        </a>
       </p>
     </td>
-    <td width="50%" align="center" style="border: 2px solid #00C7B7; border-radius: 12px; background-color: #0d1117; padding: 20px;" valign="top">
-      <h3 style="color: #00C7B7; margin-bottom: 8px;">☪️ FWAZ</h3>
-      <p style="font-size: 13px; color: #8b949e; margin-bottom: 15px;">Comprehensive Islamic app featuring digital Tasbih, Quran reading, and daily supplications.</p>
-      <p style="margin: 0;">
-        <a href="https://apps.apple.com/app/id6809103145" target="_blank" style="text-decoration: none;">
-          <img src="https://img.shields.io/badge/App%20Store-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" alt="App Store" style="border-radius: 6px;" />
+    <td width="50%" align="center" valign="top">
+      <h3>☪️ FWAZ</h3>
+      <p>Comprehensive Islamic lifestyle app featuring digital Tasbih, Quran reading, and daily supplications.</p>
+      <p>
+        <a href="https://apps.apple.com/app/id6809103145" target="_blank">
+          <img src="https://img.shields.io/badge/App%20Store-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" alt="App Store" />
         </a>
       </p>
     </td>
   </tr>
 </table>
 
-<h2 align="left">Skills & Technologies</h2>
+<br />
 
-<table>
+<h2 align="center">🛠️ Skills & Technologies</h2>
+
+<table width="100%">
   <tr>
-    <td width="50%" valign="top">
-      <h3>Mobile Apps Development</h3>
+    <td width="50%" align="center" valign="top">
+      <h3>📱 Mobile Apps Development</h3>
       <p>
         <img src="https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white" alt="Flutter" />
         <img src="https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white" alt="Android" />
       </p>
     </td>
-    <td width="50%" valign="top">
-      <h3>Languages</h3>
+    <td width="50%" align="center" valign="top">
+      <h3>💻 Languages</h3>
       <p>
         <img src="https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white" alt="Dart" />
         <img src="https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white" alt="C" />
@@ -130,25 +143,25 @@ As a Flutter Developer with 2+ years of professional experience at **SparkTech A
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3>State Management</h3>
+    <td width="50%" align="center" valign="top">
+      <h3>⚡ State Management</h3>
       <p>
         <img src="https://img.shields.io/badge/GetX-8A2BE2?style=flat&logo=flutter&logoColor=white" alt="GetX" />
         <img src="https://img.shields.io/badge/Provider-42A5F5?style=flat&logo=flutter&logoColor=white" alt="Provider" />
         <img src="https://img.shields.io/badge/BLoC-00A8E8?style=flat&logo=flutter&logoColor=white" alt="BLoC" />
       </p>
     </td>
-    <td width="50%" valign="top">
-      <h3>Publishing</h3>
+    <td width="50%" align="center" valign="top">
+      <h3>🚀 Store Publishing</h3>
       <p>
-        <img src="https://img.shields.io/badge/App%20Store%20Publishing-0D96F6?style=flat&logo=appstore&logoColor=white" alt="App Store Publishing" />
+        <img src="https://img.shields.io/badge/Google%20Play%20Console-43A047?style=flat&logo=googleplay&logoColor=white" alt="Google Play Console" />
         <img src="https://img.shields.io/badge/Apple%20App%20Store-0D96F6?style=flat&logo=appstore&logoColor=white" alt="Apple App Store" />
       </p>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3>Backend & Cloud Services</h3>
+    <td width="50%" align="center" valign="top">
+      <h3>☁️ Backend & Cloud Services</h3>
       <p>
         <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black" alt="Firebase" />
         <img src="https://img.shields.io/badge/REST%20API-0055E6?style=flat&logo=json&logoColor=white" alt="REST API" />
@@ -156,8 +169,8 @@ As a Flutter Developer with 2+ years of professional experience at **SparkTech A
         <img src="https://img.shields.io/badge/Google%20Maps-4285F4?style=flat&logo=googlemaps&logoColor=white" alt="Google Maps" />
       </p>
     </td>
-    <td width="50%" valign="top">
-      <h3>Tools & Workflow</h3>
+    <td width="50%" align="center" valign="top">
+      <h3>🧰 Tools & Workflow</h3>
       <p>
         <img src="https://img.shields.io/badge/Android%20Studio-3DDC84?style=flat&logo=androidstudio&logoColor=white" alt="Android Studio" />
         <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white" alt="VS Code" />
