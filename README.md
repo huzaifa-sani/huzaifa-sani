@@ -200,7 +200,7 @@ Mobile App Developer at OneTech | 2+ years of Flutter experience (previously at 
       <h3><a href="https://phitron.io/" target="_blank"><u>🎓 Phitron</u></a></h3>
       <p>Computer Science Fundamentals (Fall 2026)</p>
       <a href="https://phitron.io/" target="_blank">
-       <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-plain.svg" alt="C" width="44" height="44" />
+        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-line.svg" alt="C" width="44" height="44" />
         <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="44" height="44" />
         <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="44" height="44" />
       </a>
