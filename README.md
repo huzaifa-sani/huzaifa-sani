@@ -191,46 +191,45 @@ Mobile App Developer at OneTech | 2+ years of Flutter experience (previously at 
   </tr>
 </table>
 
-<h2 align="center" style="border-bottom: none;">Certifications & Continuous Learning</h2>
-<br>
+<h2 align="center">Certifications & Continuous Learning</h2>
 
-<table align="center" width="100%">
-  <!-- Row 1: Bongo Academy & Ostad -->
+<div align="center">
+<table>
   <tr>
-    <td width="50%" align="center" style="border: 2px solid #00C7B7; border-radius: 12px; background-color: #0d1117; padding: 24px;" valign="top">
-      <a href="https://bongoacademy.com/" target="_blank" style="text-decoration: none; color: inherit; display: inline-block;">
-        <h3 style="color: #00C7B7; margin-bottom: 6px; border-bottom: none;">🎓 Bongo Academy</h3>
-      </a>
-      <p style="font-size: 13px; color: #8b949e; margin-bottom: 16px;">Android App Development Certification</p>
-      <a href="https://bongoacademy.com/" target="_blank" style="text-decoration: none; border: none; outline: none; display: inline-block;">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original.svg" alt="Android" width="46" height="46" style="border: none;" />
+    <td width="50%" align="center" valign="top">
+      <a href="https://phitron.io/" target="_blank"><h3>🎓 Phitron</h3></a>
+      <p>Computer Science Fundamentals (Fall 2026)</p>
+      <a href="https://phitron.io/" target="_blank">
+        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C/C++" width="44" height="44" />
+        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="44" height="44" />
       </a>
     </td>
-    <td width="50%" align="center" style="border: 2px solid #00C7B7; border-radius: 12px; background-color: #0d1117; padding: 24px;" valign="top">
-      <a href="https://ostad.app/" target="_blank" style="text-decoration: none; color: inherit; display: inline-block;">
-        <h3 style="color: #00C7B7; margin-bottom: 6px; border-bottom: none;">🎓 Ostad</h3>
-      </a>
-      <p style="font-size: 13px; color: #8b949e; margin-bottom: 16px;">Flutter Developer Professional Training</p>
-      <a href="https://ostad.app/" target="_blank" style="text-decoration: none; border: none; outline: none; display: inline-block;">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg" alt="Flutter" width="46" height="46" style="border: none;" />
+    <td width="50%" align="center" valign="top">
+      <a href="https://ostad.app/dashboard/my-courses/682a82776a5bde5a54e7d2ae" target="_blank"><h3>🎓 Flutter</h3></a>
+      <p>Ostad - Batch 12 | Flutter Developer Training</p>
+      <a href="https://ostad.app/dashboard/my-courses/682a82776a5bde5a54e7d2ae" target="_blank">
+        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg" alt="Flutter" width="46" height="46" />
       </a>
     </td>
   </tr>
-  
-  <!-- Row 2: Phitron -->
   <tr>
-    <td colspan="2" align="center" style="border: 2px solid #00C7B7; border-radius: 12px; background-color: #0d1117; padding: 24px;" valign="top">
-      <a href="https://phitron.io/" target="_blank" style="text-decoration: none; color: inherit; display: inline-block;">
-        <h3 style="color: #00C7B7; margin-bottom: 6px; border-bottom: none;">🎓 Phitron</h3>
+    <td width="50%" align="center" valign="top">
+      <a href="https://bongoacademy.com/" target="_blank"><h3>🎓 Android Development</h3></a>
+      <p>Bongo Academy-Android App Development</p>
+      <a href="https://bongoacademy.com/" target="_blank">
+        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original.svg" alt="Android" width="46" height="46" />
       </a>
-      <p style="font-size: 13px; color: #8b949e; margin-bottom: 16px;">Computer Science Fundamentals (Fall 2026)</p>
-      <a href="https://phitron.io/" target="_blank" style="text-decoration: none; border: none; outline: none; display: inline-block;">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C/C++" width="44" height="44" style="margin-right: 12px; border: none;" />
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="44" height="44" style="border: none;" />
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://bongoacademy.com/" target="_blank"><h3>🎓 Kotlin</h3></a>
+      <p>Bongo Academy-Modern Android & Kotlin</p>
+      <a href="https://bongoacademy.com/" target="_blank">
+        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" alt="Kotlin" width="46" height="46" />
       </a>
     </td>
   </tr>
 </table>
+</div>
 
 ### Mission & Vision :
 
