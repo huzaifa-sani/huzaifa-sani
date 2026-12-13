@@ -215,14 +215,14 @@ Mobile App Developer at OneTech | 2+ years of Flutter experience (previously at 
   <tr>
     <td width="50%" align="center" valign="top">
       <a href="https://bongoacademy.com/" target="_blank"><h3>🎓 Android Development</h3></a>
-      <p>Bongo Academy-Android App Development</p>
+      <p>Bongo Academy-Android App Development | ID: 74012</p>
       <a href="https://bongoacademy.com/" target="_blank">
         <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original.svg" alt="Android" width="46" height="46" />
       </a>
     </td>
     <td width="50%" align="center" valign="top">
       <a href="https://bongoacademy.com/" target="_blank"><h3>🎓 Kotlin</h3></a>
-      <p>Bongo Academy-Modern Android & Kotlin</p>
+      <p>Bongo Academy-Batch 1 | ID: 85569</p>
       <a href="https://bongoacademy.com/" target="_blank">
         <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" alt="Kotlin" width="46" height="46" />
       </a>
