@@ -109,7 +109,7 @@ As a Flutter Developer with 2+ years of professional experience at **SparkTech A
   </tr>
 </table>
 
-<h2 align="center" style="border-bottom: none;">Flutter Ecosystem & Tech Stack</h2>
+<h2 align="center" style="border-bottom: none;">Skills & Technologies</h2>
 
 <div align="center">
 
