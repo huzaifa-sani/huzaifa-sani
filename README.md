@@ -214,8 +214,8 @@ Mobile App Developer at OneTech | 2+ years of Flutter experience (previously at 
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
-      <a href="https://bongoacademy.com/" target="_blank"><h3>🎓 Android Development</h3></a>
-      <p>Bongo Academy-Android App Development | ID: 74012</p>
+      <a href="https://bongoacademy.com/" target="_blank"><h3>🎓 Android App Development</h3></a>
+      <p> Bongo Academy | ID: 74012</p>
       <a href="https://bongoacademy.com/" target="_blank">
         <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original.svg" alt="Android" width="46" height="46" />
       </a>
