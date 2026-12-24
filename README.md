@@ -63,65 +63,56 @@
 
 Mobile App Developer at OneTech | 2+ years of Flutter experience (previously at SparkTech Agency), specializing in cross-platform production apps. Explore my live applications and key projects below:
 
+<div align="center">
 <h2 align="center">Published Apps & Real-World Projects</h2>
 
 <table width="100%">
-  <!-- Row 1: Sparky Toolbox & Prebry -->
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <h3>🚀 Sparky Toolbox</h3>
-      <p>Electrical utility & calculator toolkit available on Google Play and Apple App Store.</p>
-      <p>
-        <a href="https://play.google.com/store/apps/details?id=com.trinfjhtechsolutions.sparkytools" target="_blank">
-          <img src="https://img.shields.io/badge/Google%20Play-43A047?style=for-the-badge&logo=googleplay&logoColor=white" alt="Play Store" />
-        </a>
-        <a href="https://apps.apple.com/us/app/sparky-toolbox/id6782320797" target="_blank">
-          <img src="https://img.shields.io/badge/App%20Store-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" alt="App Store" />
-        </a>
-      </p>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <h3>👨‍🍳 Prebry</h3>
-      <p>Professional chef-hiring platform live on both Google Play and Apple App Store.</p>
-      <p>
-        <a href="https://play.google.com/store/apps/details?id=com.privae.users.ios" target="_blank">
-          <img src="https://img.shields.io/badge/Google%20Play-43A047?style=for-the-badge&logo=googleplay&logoColor=white" alt="Play Store" />
-        </a>
-        <a href="https://apps.apple.com/us/app/privae/id6756812318" target="_blank">
-          <img src="https://img.shields.io/badge/App%20Store-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" alt="App Store" />
-        </a>
-      </p>
-    </td>
-  </tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<h3>🚀 Sparky Toolbox</h3>
+<p>Electrical utility & calculator toolkit available on Apple App Store.</p>
+<p>
+<a href="https://apps.apple.com/us/app/sparky-toolbox/id6782320797" target="_blank">
+<img src="https://img.shields.io/badge/App%20Store-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" alt="App Store" />
+</a>
+</p>
+</td>
 
-  <!-- Row 2: Beauty Run & FWAZ -->
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <h3>🛍️ Beauty Run</h3>
-      <p>Full-featured e-commerce shopping app published on Google Play and Apple App Store.</p>
-      <p>
-        <a href="https://play.google.com/store/apps/details?id=com.beauty.users&pli=1" target="_blank">
-          <img src="https://img.shields.io/badge/Google%20Play-43A047?style=for-the-badge&logo=googleplay&logoColor=white" alt="Play Store" />
-        </a>
-        <a href="https://apps.apple.com/us/app/beautyrun-app/id6779861868" target="_blank">
-          <img src="https://img.shields.io/badge/App%20Store-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" alt="App Store" />
-        </a>
-      </p>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <h3>☪️ FWAZ</h3>
-      <p>Comprehensive Islamic lifestyle app featuring digital Tasbih, Quran reading, and daily supplications.</p>
-      <p>
-        <a href="https://apps.apple.com/app/id6809103145" target="_blank">
-          <img src="https://img.shields.io/badge/App%20Store-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" alt="App Store" />
-        </a>
-      </p>
-    </td>
-  </tr>
+<td width="50%" align="center" valign="top">
+<h3>👨‍🍳 Prebry (Privae)</h3>
+<p>Professional chef-hiring platform available on Apple App Store.</p>
+<p>
+<a href="https://apps.apple.com/us/app/privae/id6756812318" target="_blank">
+<img src="https://img.shields.io/badge/App%20Store-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" alt="App Store" />
+</a>
+</p>
+</td>
+</tr>
+
+<tr>
+<td width="50%" align="center" valign="top">
+<h3>🛍️ Beauty Run</h3>
+<p>Full-featured e-commerce shopping app published on Apple App Store.</p>
+<p>
+<a href="https://apps.apple.com/us/app/beautyrun-app/id6779861868" target="_blank">
+<img src="https://img.shields.io/badge/App%20Store-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" alt="App Store" />
+</a>
+</p>
+</td>
+
+<td width="50%" align="center" valign="top">
+<h3>☪️ FWAZ</h3>
+<p>Comprehensive Islamic lifestyle app featuring digital Tasbih, Quran reading, and daily supplications.</p>
+<p>
+<a href="https://apps.apple.com/app/id6809103145" target="_blank">
+<img src="https://img.shields.io/badge/App%20Store-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" alt="App Store" />
+</a>
+</p>
+</td>
+</tr>
 </table>
 
 <br />
-
 ### Skills & Technologies :
 
 <table width="100%">
