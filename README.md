@@ -62,7 +62,6 @@
 ### Achievements & Published Projects :
 
 Mobile App Developer at OneTech | 2+ years of Flutter experience (previously at SparkTech Agency), specializing in cross-platform production apps. Explore my live applications and key projects below:
-
 <div align="center">
 <h2 align="center">Published Apps & Real-World Projects</h2>
 
@@ -73,7 +72,7 @@ Mobile App Developer at OneTech | 2+ years of Flutter experience (previously at 
 <p>Electrical utility & calculator toolkit available on Apple App Store.</p>
 <p>
 <a href="https://apps.apple.com/us/app/sparky-toolbox/id6782320797" target="_blank">
-<img src="https://img.shields.io/badge/App%20Store-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" alt="App Store" />
+<img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" height="45" />
 </a>
 </p>
 </td>
@@ -83,7 +82,7 @@ Mobile App Developer at OneTech | 2+ years of Flutter experience (previously at 
 <p>Professional chef-hiring platform available on Apple App Store.</p>
 <p>
 <a href="https://apps.apple.com/us/app/privae/id6756812318" target="_blank">
-<img src="https://img.shields.io/badge/App%20Store-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" alt="App Store" />
+<img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" height="45" />
 </a>
 </p>
 </td>
@@ -95,7 +94,7 @@ Mobile App Developer at OneTech | 2+ years of Flutter experience (previously at 
 <p>Full-featured e-commerce shopping app published on Apple App Store.</p>
 <p>
 <a href="https://apps.apple.com/us/app/beautyrun-app/id6779861868" target="_blank">
-<img src="https://img.shields.io/badge/App%20Store-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" alt="App Store" />
+<img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" height="45" />
 </a>
 </p>
 </td>
@@ -105,14 +104,13 @@ Mobile App Developer at OneTech | 2+ years of Flutter experience (previously at 
 <p>Comprehensive Islamic lifestyle app featuring digital Tasbih, Quran reading, and daily supplications.</p>
 <p>
 <a href="https://apps.apple.com/app/id6809103145" target="_blank">
-<img src="https://img.shields.io/badge/App%20Store-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" alt="App Store" />
+<img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" height="45" />
 </a>
 </p>
 </td>
 </tr>
 </table>
-
-<br />
+</div>
 ### Skills & Technologies :
 
 <table width="100%">
